@@ -1,0 +1,6 @@
+package robo;
+
+public class RoboInsdustrial {
+    private String nome;
+    private 
+}

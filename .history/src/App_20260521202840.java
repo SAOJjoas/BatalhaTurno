@@ -1,0 +1,12 @@
+import robo.RoboInsdustrial;
+
+public class App {
+    public static void main(String[] args) throws Exception {
+        for(int i = 0; i < 2; i++){
+            System.out.println("Digite o nome do seu robô");
+        }
+        while(true){
+            
+        }
+    }
+}

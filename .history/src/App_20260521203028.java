@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+import robo.RoboInsdustrial;
+
+public class App {
+    public static void main(String[] args) throws Exception {
+        Scanner sc = new Scanner(System.in);
+        for(int i = 0; i < 2; i++){
+            System.out.println("Digite o nome do seu robô: ");
+            String nome = sc.next();
+            System.out.println("Digite a energia do robô: ");
+            int energia = 
+        }
+        while(true){
+            
+        }
+    }
+}
